@@ -6,6 +6,7 @@ if (CMOCKA_FOUND)
     arithmetic
     crypto_clear
     shell_completion
+    source_seek_compute_offset
   )
 
   foreach(PROGRAM IN LISTS CMOCKA_TEST_PROGRAMS)
@@ -80,6 +81,7 @@ if (NIHTEST)
     programs/sourcesh/commit_write.c
     programs/sourcesh/create_buffer.c
     programs/sourcesh/create_file.c
+    programs/sourcesh/create_nul.c
     programs/sourcesh/create_window.c
     programs/sourcesh/free.c
     programs/sourcesh/is_seekable.c
